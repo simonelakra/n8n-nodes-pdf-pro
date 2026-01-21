@@ -1,0 +1,8 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="60" height="60" rx="12" fill="#E23E3E"/>
+<path d="M18 15V45H42V23L34 15H18Z" fill="white" fill-opacity="0.2"/>
+<path d="M18 15V45H42V23L34 15H18Z" stroke="white" stroke-width="2" stroke-linejoin="round"/>
+<path d="M34 15V23H42" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24 30H36M24 36H36" stroke="white" stroke-width="2" stroke-linecap="round"/>
+<text x="32" y="52" fill="white" font-family="Arial" font-weight="bold" font-size="10" text-anchor="middle">PRO</text>
+</svg>
